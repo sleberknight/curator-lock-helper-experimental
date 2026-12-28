@@ -6,7 +6,7 @@
     <parent>
         <groupId>org.kiwiproject</groupId>
         <artifactId>kiwi-parent</artifactId>
-        <version>3.0.47</version>
+        <version>3.0.48</version>
     </parent>
 
     <artifactId>curator-lock-helper-experimental</artifactId>
@@ -29,7 +29,7 @@
     </scm>
 
     <properties>
-        <kiwi-bom.version>3.3.7</kiwi-bom.version>
+        <kiwi-bom.version>3.3.8</kiwi-bom.version>
         <kiwi.version>5.5.0</kiwi.version>
 
         <!-- Versions for required/provided dependencies -->
